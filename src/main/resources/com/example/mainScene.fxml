@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.text.Font?>
 
-<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="393.0" prefWidth="653.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="489.0" prefWidth="653.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
    <children>
       <TableView fx:id="cityTable" layoutX="15.0" layoutY="100.0" prefHeight="278.0" prefWidth="613.0">
         <columns>
@@ -23,5 +24,15 @@
       </Label>
       <Label layoutX="207.0" layoutY="74.0" text="Készítette: Lovas Viktor II-E, 2026.12.22." />
       <Label layoutX="143.0" layoutY="49.0" prefHeight="17.0" prefWidth="380.0" text="https://szit.hu/doku.php?id=oktatas:web:feladatok:kliens#feladat_0104" />
+      <Button layoutX="162.0" layoutY="404.0" mnemonicParsing="false" onAction="#onClickAboutBtn" text="Névjegy">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="389.0" layoutY="404.0" mnemonicParsing="false" onAction="#onClickExitBtn" text="Kilépés">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
    </children>
 </Pane>

@@ -13,7 +13,11 @@ package com.example;
 import java.util.ArrayList;
 import java.util.List;
 
+import javafx.application.Platform;
+import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.scene.control.Alert;
+import javafx.scene.control.Alert.AlertType;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.cell.PropertyValueFactory;
@@ -55,6 +59,31 @@ public class MainController {
         // cityList.add(new City("Mezőtúr", "Jász-Nagykun Szolnok", 8.25, 17000));
 
         cityTable.getItems().addAll(cityList);
+    }
+
+
+    @FXML
+    void onClickAboutBtn(ActionEvent event) {
+        Alert a = new Alert(AlertType.INFORMATION);
+        // a.setWidth(500.0);
+        a.setTitle("Névjegy");
+        a.setHeaderText("latogatni");
+        a.setContentText(
+            "latogatni 1.0\n" + 
+            "Szoft II-E\n" + 
+            "Licenc: MIT\n" + 
+            "JavaFX\nKészült: 2026-12-22\n" +
+            "készítette: Lovas Viktor");
+        a.getDialogPane().setPrefWidth(420);
+        a.getDialogPane().setPrefHeight(300);
+        a.initOwner(App.currentStage);
+        a.show();
+    }
+
+    
+    @FXML
+    void onClickExitBtn(ActionEvent event) {
+        Platform.exit();
     }
 
 }
