@@ -1,3 +1,13 @@
+/*
+* File: City.java
+* Author: Lovas Viktor
+* Copyright: 2026, Lovas Viktor
+* Group: Szoft II-E
+* Date: 2026-12-22
+* Github: https://github.com/LoViki/iie_latogatni.git
+* Licenc: MIT
+*/
+
 package com.example;
 
 public class City {
